@@ -39,7 +39,7 @@ python -m experiments.plot_results               # results/fig3 ... fig7 (from t
 ```
 
 Storage, rebuild work and tamper results are deterministic (fixed seeds). Latency depends on the
-machine: re-run `run_latency_experiment` on your own computer and update Table IX of the report.
+device hence re-run `run_latency_experiment` on your own computer might get different results .
 
 ## Report ↔ code map
 
