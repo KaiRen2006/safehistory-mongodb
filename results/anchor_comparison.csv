@@ -1,0 +1,5 @@
+design,versions,mean_bytes,p95_bytes,worst_bytes,full_copies
+aeon_style,20,836.91,3218.65,5677,2.0
+aeon_style,40,1024.26,3472.05,7503,4.0
+safe_history,20,332.1,1075.45,2204,2.17
+safe_history,40,376.94,1180.05,2237,4.88

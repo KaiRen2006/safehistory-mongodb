@@ -1,0 +1,11 @@
+design,setting,versions,avg_kb,mean_bytes,p95_bytes,worst_bytes,full_copies
+aeon_style,every 5,40,21.66,463.2,2218.0,5616,8.0
+aeon_style,every 7,40,19.64,654.4,2661.3,5779,6.0
+aeon_style,every 10,40,17.48,1024.3,3472.0,7503,4.0
+aeon_style,every 15,40,16.39,1483.1,4346.6,8005,3.0
+aeon_style,every 20,40,15.29,2240.7,5901.0,9793,2.0
+safe_history,alpha=0.25,40,20.68,98.7,320.0,557,11.59
+safe_history,alpha=0.5,40,18.43,158.9,515.0,1108,8.14
+safe_history,alpha=1.0,40,17.69,376.9,1180.0,2237,4.88
+safe_history,alpha=2.0,40,18.08,1669.5,3686.0,4487,2.93
+safe_history,alpha=4.0,40,17.08,2351.4,4957.6,7155,1.66
