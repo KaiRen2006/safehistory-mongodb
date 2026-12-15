@@ -25,12 +25,35 @@ Parameters are in `config.py` (α = 1.0, cap = 32, 16-byte digests, AeonG interv
 
 Python 3.10+, MongoDB 6.0+ on `localhost:27017` (`docker compose up -d` starts one), and
 `pip install -r requirements.txt`. Set `MONGO_URI` / `SAFEHISTORY_DB` to use another server or database.
+## Setup (once)
 
+Open a terminal **inside the project folder** (the one that contains `main.py`).
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate          # Windows (PowerShell)   |   source .venv/bin/activate   # Mac/Linux
+pip install -r requirements.txt
+```
+![Project Screenshot](Install_requirements.png)
+Check that MongoDB is reachable (it should print a version number):
+
+```bash
+python -c "import pymongo; print(pymongo.MongoClient(serverSelectionTimeoutMS=3000).server_info()['version'])"
+```
+![Project Screenshot](CheckMongo.png)
+Each time you open a new terminal, activate the environment again before running anything.
 ## Run
 
 ```bash
+python -m pytest tests -q                        # 39 unit tests (use the database safehistory_test)
+```
+![Project Screenshot](Run_unit_test.png)
+
+```bash
 python main.py                 # tests, all experiments, figures (takes several minutes)
-python -m pytest tests -q      # 39 unit tests only (uses the database safehistory_test)
+
+Or Run one by one (Recommended)
+
 python -m experiments.run_storage_experiment     # results/storage_versions.csv, storage_scaling.csv  (O1)
 python -m experiments.run_anchor_experiment      # results/anchor_comparison.csv                      (O2)
 python -m experiments.run_tradeoff_sweep         # results/tradeoff_sweep.csv                         (O2)
