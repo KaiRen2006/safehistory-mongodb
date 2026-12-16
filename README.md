@@ -99,6 +99,8 @@ device hence re-run `run_latency_experiment` on your own computer might get diff
 ![Project Screenshot](results/screenshot/05_tamperexperiment.png)
 
 ## Latency and Plot Results
+Hardware Disclaimer: Latency benchmarks reflect results from our specific test environment. Real-world results may differ based on system specifications (processor, RAM, storage), display refresh rate, and network stability.
+
 ![Project Screenshot](results/screenshot/06_latency_and_plot_result.png)
 
 
